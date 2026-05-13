@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "requests": [
+    {
+      "component": "receipt-worker",
+      "package": "boto3",
+      "ecosystem": "pypi",
+      "purpose": "AWS SDK for SQS, S3, and Textract clients (async wrappers use asyncio.to_thread).",
+      "requiredNow": true
+    },
+    {
+      "component": "receipt-worker",
+      "package": "httpx",
+      "ecosystem": "pypi",
+      "purpose": "Async HTTP client for Meal API POST /internal/meals/{mealId}/receipt-status.",
+      "requiredNow": true
+    },
+    {
+      "component": "receipt-worker",
+      "package": "asyncpg",
+      "ecosystem": "pypi",
+      "purpose": "Async Postgres driver for receipt_processing_jobs and receipt_items persistence.",
+      "requiredNow": true
+    },
+    {
+      "component": "receipt-worker",
+      "package": "pytest",
+      "ecosystem": "pypi",
+      "purpose": "Optional test runner; stdlib unittest is supported for the included tests.",
+      "requiredNow": false
+    }
+  ]
+}
