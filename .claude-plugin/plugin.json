@@ -1,0 +1,5 @@
+{
+  "name": "system-design",
+  "version": "0.1.0",
+  "description": "Top-down architecture design assistant. Conversations produce a structured architecture.json describing components, functions, interfaces, and flows."
+}
